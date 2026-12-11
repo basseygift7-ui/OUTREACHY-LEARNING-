@@ -1,0 +1,11 @@
+# Day 6 - While Loop Guessing Game
+
+
+secret = 7
+guess = 0
+
+while guess != secret :
+	guess = int(input("guess a number betweent 1 and 10: "))
+	print("you guess:" , guess)
+	
+print(" correct ! you got it ! ")
